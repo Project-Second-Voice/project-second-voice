@@ -4689,6 +4689,38 @@ const stories = [
     summary: "Today, we are sharing the story of Venkata Vasamsetty. Venkata came to the United States from India on a visa in 1999 and later received a green card. She works in special education in North Carolina and has daughters and grandchildren.\n\nIn 2022, Venkata visited India to care for her elderly parents. A serious case of COVID-19 left her hospitalized for more than two weeks and delayed her return to the U.S. After she returned, the Department of Homeland Security (DHS) began deportation proceedings, arguing that her extended absence showed she had abandoned her permanent residency. Venkata challenged the case in court, and the judge dismissed it after DHS failed to provide evidence to support its claim.\n\nA few months later, Immigration and Customs Enforcement (ICE) detained Venkata without warning at a scheduled check-in and transferred her to the Irwin County Detention Center in Georgia. Venkata had no criminal record, and her family said she had never received even a traffic ticket. She has diabetes and had several abnormal blood sugar readings. Her daughters worried that she would struggle to get adequate medical care and suitable food in detention, and they feared for her life.\n\nVenkata was released on bond and could continue her immigration case outside detention. The sources used for this post include The Independent, NBC News, and ABC11. We encourage you to read their reporting to learn more about Venkata’s story.",
     tiktokLink: "https://www.tiktok.com/@projectsecondvoice/photo/7711148789771324686?is_from_webapp=1&sender_device=pc&web_id=7441831609211422238",
     link: "stories.html#venkata-vasamsetty-story"
+  },
+  {
+    order: 174,
+    slug: "sofia-hernandez-mejia-story",
+    images: [
+      "stories/sofia-hernandez-mejia-story/1.png",
+      "stories/sofia-hernandez-mejia-story/2.png",
+      "stories/sofia-hernandez-mejia-story/3.png",
+      "stories/sofia-hernandez-mejia-story/4.png",
+      "stories/sofia-hernandez-mejia-story/5.png",
+      "stories/sofia-hernandez-mejia-story/6.png",
+      "stories/sofia-hernandez-mejia-story/7.png",
+      "stories/sofia-hernandez-mejia-story/8.png",
+      "stories/sofia-hernandez-mejia-story/9.png",
+      "stories/sofia-hernandez-mejia-story/10.png",
+      "stories/sofia-hernandez-mejia-story/11.png",
+      "stories/sofia-hernandez-mejia-story/12.png",
+      "stories/sofia-hernandez-mejia-story/13.png"
+    ],
+    featured: false,
+    isNewest: false,
+    state: "Washington",
+    location: "Mountlake Terrace, Washington",
+    map: { state: "Washington" },
+    tags: ["Asylum", "Detention", "Family", "ICE", "Legal Status", "Mexican", "Worker"],
+    title: "Sofia Hernandez Mejia's Story",
+    preserveSummaryParagraphs: true,
+    summary: "Today, we are sharing the story of Sofia Hernandez Mejia. Sofia and her father came to the United States from Mexico on tourist visas. She later applied for a green card through her husband, Jose, a U.S. citizen.\n\nSofia, Jose, and her father were boarding an Alaska Airlines flight to a family event at Seattle-Tacoma International Airport when plainclothes ICE agents approached them. ICE detained Sofia and her father, alleging they had overstayed their visas. Both had pending immigration applications. In video recorded by bystanders, Sofia can be heard saying she had a valid work permit as people called for agents to release her.\n\nJose said he felt helpless as he tried to protect his wife and father-in-law. Federal officials accused Sofia of assaulting agents by throwing coffee. Jose disputed the allegation and said the coffee spilled when agents shoved them. Sofia and her father were held at a detention facility in Tacoma, Washington, as community members called for their release.\n\nThis story draws on coverage from CBS News, PBS News, and The Fulcrum. A GoFundMe was set up to help Sofia’s family cover legal expenses.",
+    tiktokLink: "https://www.tiktok.com/@projectsecondvoice/photo/7713773415248743710?is_from_webapp=1&sender_device=pc&web_id=7441831609211422238",
+    supportLink: "https://gofund.me/810b78b94",
+    supportLinkLabel: "Support Sofia’s family",
+    link: "stories.html#sofia-hernandez-mejia-story"
   }
 ];
 
