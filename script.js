@@ -4721,6 +4721,34 @@ const stories = [
     supportLink: "https://gofund.me/810b78b94",
     supportLinkLabel: "Support Sofia’s family",
     link: "stories.html#sofia-hernandez-mejia-story"
+  },
+  {
+    order: 175,
+    slug: "eva-yi-xie-story",
+    images: [
+      "stories/eva-yi-xie-story/1.png",
+      "stories/eva-yi-xie-story/2.png",
+      "stories/eva-yi-xie-story/3.png",
+      "stories/eva-yi-xie-story/4.png",
+      "stories/eva-yi-xie-story/5.png",
+      "stories/eva-yi-xie-story/6.png",
+      "stories/eva-yi-xie-story/7.png",
+      "stories/eva-yi-xie-story/8.png",
+      "stories/eva-yi-xie-story/9.png",
+      "stories/eva-yi-xie-story/10.png",
+      "stories/eva-yi-xie-story/11.png"
+    ],
+    featured: false,
+    isNewest: false,
+    state: "New Jersey",
+    location: "Princeton, New Jersey",
+    map: { state: "New Jersey" },
+    tags: ["Asylum", "Detention", "ICE", "Student", "Wrongful Detention"],
+    title: "Eva Yi Xie's Story",
+    preserveSummaryParagraphs: true,
+    summary: "Today, we are sharing the story of Eva Yi Xie. When Eva was 14, she and her parents left Shanghai for the United States on tourist visas in what she described as an “overnight decision.” Eva said her parents sought refuge after facing political persecution. She went on to become a finalist in the Regeneron Science Talent Search, graduate from MIT, and pursue a Ph.D. in neuroscience at Princeton University.\n\nOn November 19, 2026, during Eva’s third year at Princeton, U.S. Immigration and Customs Enforcement (ICE) detained her at Ronald Reagan Washington National Airport in Virginia after she presented her research at the Society for Neuroscience annual conference in Washington, D.C. The Department of Homeland Security said she lacked authorization to study in the United States. Her asylum application was pending, and she had no criminal record.\n\nICE transferred Eva between detention facilities in Virginia. Princeton students and staff rallied for her release, and her partner called for her to come home, praising her work as a neuroscience researcher. On December 3, two weeks after she was detained, a federal judge ordered her immediate release and barred officials from detaining her again while her asylum case was pending unless circumstances changed.\n\nThe sources used for this post include The New York Times, The Daily Princetonian, The Science Survey, and the South China Morning Post. We encourage you to read their reporting to learn more about Eva’s story.",
+    tiktokLink: "https://www.tiktok.com/@projectsecondvoice/photo/7716359544506502414?is_from_webapp=1&sender_device=pc&web_id=7441831609211422238",
+    link: "stories.html#eva-yi-xie-story"
   }
 ];
 
