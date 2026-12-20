@@ -4749,6 +4749,34 @@ const stories = [
     summary: "Today, we are sharing the story of Eva Yi Xie. When Eva was 14, she and her parents left Shanghai for the United States on tourist visas in what she described as an “overnight decision.” Eva said her parents sought refuge after facing political persecution. She went on to become a finalist in the Regeneron Science Talent Search, graduate from MIT, and pursue a Ph.D. in neuroscience at Princeton University.\n\nOn November 19, 2026, during Eva’s third year at Princeton, U.S. Immigration and Customs Enforcement (ICE) detained her at Ronald Reagan Washington National Airport in Virginia after she presented her research at the Society for Neuroscience annual conference in Washington, D.C. The Department of Homeland Security said she lacked authorization to study in the United States. Her asylum application was pending, and she had no criminal record.\n\nICE transferred Eva between detention facilities in Virginia. Princeton students and staff rallied for her release, and her partner called for her to come home, praising her work as a neuroscience researcher. On December 3, two weeks after she was detained, a federal judge ordered her immediate release and barred officials from detaining her again while her asylum case was pending unless circumstances changed.\n\nThe sources used for this post include The New York Times, The Daily Princetonian, The Science Survey, and the South China Morning Post. We encourage you to read their reporting to learn more about Eva’s story.",
     tiktokLink: "https://www.tiktok.com/@projectsecondvoice/photo/7716359544506502414?is_from_webapp=1&sender_device=pc&web_id=7441831609211422238",
     link: "stories.html#eva-yi-xie-story"
+  },
+  {
+    order: 176,
+    slug: "charlotte-ortiz-story",
+    images: [
+      "stories/charlotte-ortiz-story/1.png",
+      "stories/charlotte-ortiz-story/2.png",
+      "stories/charlotte-ortiz-story/3.png",
+      "stories/charlotte-ortiz-story/4.png",
+      "stories/charlotte-ortiz-story/5.png",
+      "stories/charlotte-ortiz-story/6.png",
+      "stories/charlotte-ortiz-story/7.png",
+      "stories/charlotte-ortiz-story/8.png",
+      "stories/charlotte-ortiz-story/9.png",
+      "stories/charlotte-ortiz-story/10.png",
+      "stories/charlotte-ortiz-story/11.png"
+    ],
+    featured: false,
+    isNewest: false,
+    state: "Louisiana",
+    location: "Gretna, Louisiana",
+    map: { state: "Louisiana" },
+    tags: ["Asylum", "Child", "Detention", "Family", "Family Separation", "ICE", "Student", "Venezuelan"],
+    title: "Charlotte Ortiz's Story",
+    preserveSummaryParagraphs: true,
+    summary: "Today, we are sharing the story of Charlotte Ortiz. Charlotte is a 7-year-old who was detained after immigration officers arrested her mother shortly after she dropped Charlotte off at school. They were held at the Dilley detention facility in Texas from late October. While in detention, Charlotte wrote a letter to President Trump, requesting that she and her mother be released so she could see her dad once again and go back to school.\n\nThe family sought asylum in the United States, fleeing Venezuela because of corruption, criminal extortion, and a lack of freedom, hoping to provide Charlotte with a better life. They arrived under a humanitarian parole program introduced by the Biden administration and later discontinued under Trump. According to Charlotte’s father, the family has no criminal record. After arriving in Miami, they settled in Gretna, Louisiana, where Charlotte’s parents make a living as delivery drivers and pay taxes. They are also active in their church and regularly attend services.\n\nDuring her detention, Charlotte struggled with the food served in Dilley and, according to her father, lost about 15 pounds. Thankfully, through public support and the efforts of her legal team, Charlotte and her mother were released after six weeks in detention. Charlotte has finally reunited with her father and can return to her friends and teachers at William Hart Elementary. Many other children remain in immigration detention or are separated from their parents.\n\nThe sources used for this post include The Guardian and Perdido Street. If you would like to learn more about Charlotte’s story, we encourage you to read the reporting published by these organizations.",
+    tiktokLink: "https://www.tiktok.com/@projectsecondvoice/photo/7718987427293023501?is_from_webapp=1&sender_device=pc&web_id=7441831609211422238",
+    link: "stories.html#charlotte-ortiz-story"
   }
 ];
 
