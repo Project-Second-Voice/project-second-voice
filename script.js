@@ -4777,6 +4777,37 @@ const stories = [
     summary: "Today, we are sharing the story of Charlotte Ortiz. Charlotte is a 7-year-old who was detained after immigration officers arrested her mother shortly after she dropped Charlotte off at school. They were held at the Dilley detention facility in Texas from late October. While in detention, Charlotte wrote a letter to President Trump, requesting that she and her mother be released so she could see her dad once again and go back to school.\n\nThe family sought asylum in the United States, fleeing Venezuela because of corruption, criminal extortion, and a lack of freedom, hoping to provide Charlotte with a better life. They arrived under a humanitarian parole program introduced by the Biden administration and later discontinued under Trump. According to Charlotte’s father, the family has no criminal record. After arriving in Miami, they settled in Gretna, Louisiana, where Charlotte’s parents make a living as delivery drivers and pay taxes. They are also active in their church and regularly attend services.\n\nDuring her detention, Charlotte struggled with the food served in Dilley and, according to her father, lost about 15 pounds. Thankfully, through public support and the efforts of her legal team, Charlotte and her mother were released after six weeks in detention. Charlotte has finally reunited with her father and can return to her friends and teachers at William Hart Elementary. Many other children remain in immigration detention or are separated from their parents.\n\nThe sources used for this post include The Guardian and Perdido Street. If you would like to learn more about Charlotte’s story, we encourage you to read the reporting published by these organizations.",
     tiktokLink: "https://www.tiktok.com/@projectsecondvoice/photo/7718987427293023501?is_from_webapp=1&sender_device=pc&web_id=7441831609211422238",
     link: "stories.html#charlotte-ortiz-story"
+  },
+  {
+    order: 177,
+    slug: "richard-parias-story",
+    images: [
+      "stories/richard-parias-story/1.png",
+      "stories/richard-parias-story/2.png",
+      "stories/richard-parias-story/3.png",
+      "stories/richard-parias-story/4.png",
+      "stories/richard-parias-story/5.png",
+      "stories/richard-parias-story/6.png",
+      "stories/richard-parias-story/7.png",
+      "stories/richard-parias-story/8.png",
+      "stories/richard-parias-story/9.png",
+      "stories/richard-parias-story/10.png",
+      "stories/richard-parias-story/11.png",
+      "stories/richard-parias-story/12.png",
+      "stories/richard-parias-story/13.png",
+      "stories/richard-parias-story/14.png"
+    ],
+    featured: false,
+    isNewest: false,
+    state: "California",
+    location: "Los Angeles, California",
+    map: { state: "California" },
+    tags: ["Detention", "Family", "Family Separation", "ICE", "Journalist", "Medical/Humanitarian", "Mexican", "Parent", "Wrongful Detention"],
+    title: "Richard Parias' Story",
+    preserveSummaryParagraphs: true,
+    summary: "Today, we are sharing Richard Parias’s story. Richard came to the United States from Mexico in 2002 at age 20. He spent more than two decades in Los Angeles, where he raised a son and a daughter, both U.S. citizens. Richard worked in construction before becoming a journalist on TikTok. He built a following by covering community events, emergencies, and immigration arrests. According to NPR, his coverage of federal agents in Los Angeles drew the attention of Immigration and Customs Enforcement (ICE).\n\nOn October 21, 2025, Richard wished his son, Ulises, a good day at school. Just minutes later, Ulises heard a commotion outside their home. As Richard was leaving, ICE agents boxed in his car, and an agent shot him in the left elbow. Richard was taken to the hospital for surgery.\n\nRichard had no prior criminal record. Federal prosecutors charged him with assaulting a federal officer. A judge later dismissed the case because Richard had been denied access to his lawyers.\n\nAfter his hospital stay, Richard was held in federal custody and later transferred to the Adelanto ICE Processing Center in California. His lawyers said he did not receive adequate medical care for his injury. His arm remained in a sling for six months without physical therapy. He experienced sharp pain, inflammation, and a loss of mobility. Richard also reported finding worms in his drinking water. Between September 2025 and March 2026, four people died in detention at Adelanto.\n\nBack home, Ulises called his father every day and took his sister to school. He also struggled to navigate his father’s legal case. Watching the World Cup gave him a few moments of joy, but this was the first time he had watched the tournament without his dad. Ulises said it felt wrong to watch the games alone.\n\nAfter more than a year in detention, Richard was released when a federal judge ruled that his detention was unlawful. He made it home just in time to celebrate Thanksgiving with his family. In his first TikTok livestream after his release, Richard thanked his viewers for their support and encouraged them to keep their spirits high. He told them that nothing was impossible and urged them never to give up.\n\nThe sources used for this post include LA Public Press and NPR. If you would like to learn more about Richard’s story, we encourage you to read their reporting.",
+    tiktokLink: "https://www.tiktok.com/@projectsecondvoice/photo/7721189885117336846?is_from_webapp=1&sender_device=pc&web_id=7441831609211422238",
+    link: "stories.html#richard-parias-story"
   }
 ];
 
